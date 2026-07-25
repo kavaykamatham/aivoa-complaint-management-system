@@ -1,0 +1,33 @@
+From: quality@medisource-distributors.com
+To: complaints@pharmamanuf.example
+Subject: Complaint - Discoloration in Metformin HCl Batch
+
+Hello Team,
+
+We are writing to report a quality issue with a recent shipment.
+
+Customer: MediSource Distributors Pvt Ltd
+Product: Metformin Hydrochloride
+Strength: 500mg
+Batch/Lot Number: MET-0724-B
+Manufacturing Date: 2026-01-15
+Expiry Date: 2028-01-14
+Quantity Affected: approximately 8,000 tablets
+
+During a routine incoming QA check on 2026-07-18, our team observed
+yellowish discoloration on roughly 15% of tablets sampled from three
+different containers in the batch. The discoloration appears
+concentrated on one edge of the tablets, consistent with possible
+moisture exposure during storage or a coating defect.
+
+No adverse patient events have been reported yet, but we are holding
+the remaining stock pending your investigation, given this is an
+oral hypoglycemic product used chronically by diabetic patients.
+
+Please advise on next steps and let us know if you require samples
+for your investigation.
+
+Regards,
+Anita Rao
+Quality Assurance Manager
+MediSource Distributors Pvt Ltd

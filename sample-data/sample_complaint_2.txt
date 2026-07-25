@@ -1,0 +1,21 @@
+Complaint logged via Distributor Portal
+Customer Name: Sunrise Pharma Traders
+Product Name: Paracetamol API
+Product Strength/Grade: IP Grade, 99.5% purity
+Batch/Lot Number: PCM-API-0619
+Manufacturing Date: 2026-05-02
+Expiry Date: 2028-05-01
+Quantity Affected: 25 kg
+
+Complaint Type: Packaging Defect
+Complaint Date: 2026-07-20
+
+Description: The outer HDPE drum for one unit in the shipment arrived
+with a cracked lid and a broken tamper-evident seal. The inner
+poly-lined bag appeared intact and the product itself looked
+unaffected, but we are flagging this for documentation since the
+tamper-evident seal was compromised in transit.
+
+No contamination is suspected at this time; this appears to be a
+logistics/packaging handling issue rather than a product quality
+issue.
